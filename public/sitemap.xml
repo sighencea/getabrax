@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.getabrax.com/de</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.getabrax.com/en"/>
+  </url>
+  <url>
+    <loc>https://www.getabrax.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.getabrax.com/en"/>
+  </url>
+  <url><loc>https://www.getabrax.com/de/winterdienst</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/winterdienst"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/winter-service"/></url>
+  <url><loc>https://www.getabrax.com/en/winter-service</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/winterdienst"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/winter-service"/></url>
+  <url><loc>https://www.getabrax.com/de/schluessel</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/schluessel"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/keys"/></url>
+  <url><loc>https://www.getabrax.com/en/keys</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/schluessel"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/keys"/></url>
+  <url><loc>https://www.getabrax.com/de/offline</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/offline"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/offline"/></url>
+  <url><loc>https://www.getabrax.com/en/offline</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/offline"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/offline"/></url>
+  <url><loc>https://www.getabrax.com/de/muelltonnen</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/muelltonnen"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/waste-collection"/></url>
+  <url><loc>https://www.getabrax.com/en/waste-collection</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/muelltonnen"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/waste-collection"/></url>
+  <url><loc>https://www.getabrax.com/de/schadensmeldung</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/schadensmeldung"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/damage-reporting"/></url>
+  <url><loc>https://www.getabrax.com/en/damage-reporting</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/schadensmeldung"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/damage-reporting"/></url>
+  <url><loc>https://www.getabrax.com/de/contact</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/contact"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/contact"/></url>
+  <url><loc>https://www.getabrax.com/en/contact</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/contact"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/contact"/></url>
+  <url><loc>https://www.getabrax.com/de/about</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/about"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/about"/></url>
+  <url><loc>https://www.getabrax.com/en/about</loc><xhtml:link rel="alternate" hreflang="de" href="https://www.getabrax.com/de/about"/><xhtml:link rel="alternate" hreflang="en" href="https://www.getabrax.com/en/about"/></url>
+  <url><loc>https://www.getabrax.com/de/privacy-policy</loc></url>
+  <url><loc>https://www.getabrax.com/en/privacy-policy</loc></url>
+  <url><loc>https://www.getabrax.com/de/terms-of-service</loc></url>
+  <url><loc>https://www.getabrax.com/en/terms-of-service</loc></url>
+  <url><loc>https://www.getabrax.com/de/delete-account</loc></url>
+  <url><loc>https://www.getabrax.com/en/delete-account</loc></url>
+</urlset>

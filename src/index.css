@@ -197,3 +197,10 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* body is a flex container, so #root is a flex item whose automatic min-width
+   would be its content width: a wide table inside a scroll container would
+   then stretch the whole page instead of scrolling. */
+#root {
+  min-width: 0;
+}

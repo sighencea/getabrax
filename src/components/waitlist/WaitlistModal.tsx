@@ -1,140 +1,75 @@
-import React, { useEffect, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { X, CheckCircle } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useWaitlist } from '../context/WaitlistContext';
 import { WaitlistForm } from './WaitlistForm';
+import { useFocusTrap } from '../../hooks/useFocusTrap';
+import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 
 export const WaitlistModal: React.FC = () => {
   const { t } = useTranslation();
   const { isWaitlistOpen, closeWaitlist } = useWaitlist();
   const [showSuccess, setShowSuccess] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
 
-  // Reset success state when modal closes
+  const handleClose = useCallback(() => closeWaitlist(), [closeWaitlist]);
+  useFocusTrap(dialogRef, isWaitlistOpen, handleClose);
+  useBodyScrollLock(isWaitlistOpen);
+
   useEffect(() => {
-    if (!isWaitlistOpen) {
-      // Delay reset so animation completes
-      const timer = setTimeout(() => setShowSuccess(false), 300);
-      return () => clearTimeout(timer);
-    }
+    if (!isWaitlistOpen) setShowSuccess(false);
   }, [isWaitlistOpen]);
 
-  // Prevent body scroll when modal is open
-  useEffect(() => {
-    if (isWaitlistOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'unset';
-    }
-    return () => {
-      document.body.style.overflow = 'unset';
-    };
-  }, [isWaitlistOpen]);
-
-  // Close on Escape key
-  useEffect(() => {
-    const handleEscape = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && isWaitlistOpen) {
-        closeWaitlist();
-      }
-    };
-
-    document.addEventListener('keydown', handleEscape);
-    return () => document.removeEventListener('keydown', handleEscape);
-  }, [isWaitlistOpen, closeWaitlist]);
-
-  const handleSuccess = () => {
-    setShowSuccess(true);
-  };
-
-  const handleClose = () => {
-    closeWaitlist();
-  };
+  if (!isWaitlistOpen) return null;
 
   return (
-    <AnimatePresence>
-      {isWaitlistOpen && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4"
-          onClick={handleClose}
-        >
-          <motion.div
-            initial={{ scale: 0.9, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            exit={{ scale: 0.9, opacity: 0 }}
-            transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-            className="bg-white rounded-2xl max-w-md w-full shadow-2xl max-h-[90vh] overflow-hidden"
-            onClick={(e) => e.stopPropagation()}
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+      onClick={handleClose}
+    >
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="waitlist-title"
+        className="w-full max-w-md max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-2xl"
+        onClick={event => event.stopPropagation()}
+      >
+        <div className="relative bg-blue-700 px-6 py-5 text-white">
+          <h2 id="waitlist-title" className="text-xl font-bold">
+            {t('waitlist.title')}
+          </h2>
+          <p className="mt-1 text-sm text-blue-100">{t('waitlist.subtitle')}</p>
+          <button
+            type="button"
+            onClick={handleClose}
+            aria-label={t('common.close')}
+            className="absolute right-4 top-4 rounded-full p-1 text-white/80 hover:bg-white/10 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
-            {/* Gradient Header */}
-            <div className="bg-gradient-to-r from-blue-700 via-blue-600 to-blue-500 px-6 py-5 relative">
-              <h3 className="text-xl font-bold text-white">
-                {t('waitlist.title')}
-              </h3>
-              <p className="text-white/90 text-sm mt-1">{t('waitlist.subtitle')}</p>
+            <X className="h-6 w-6" aria-hidden="true" />
+          </button>
+        </div>
+
+        <div className="p-6">
+          {showSuccess ? (
+            <div role="status" className="py-4 text-center">
+              <CheckCircle className="mx-auto mb-4 h-12 w-12 text-green-600" aria-hidden="true" />
+              <h3 className="mb-2 text-2xl font-bold text-gray-900">{t('waitlist.successTitle')}</h3>
+              <p className="mb-6 text-gray-700">{t('waitlist.successMessage')}</p>
               <button
+                type="button"
                 onClick={handleClose}
-                className="absolute top-4 right-4 text-white/80 hover:text-white transition-colors p-1 rounded-full hover:bg-white/10"
-                aria-label="Close modal"
+                data-autofocus
+                className="rounded-lg bg-blue-600 px-6 py-2.5 font-semibold text-white hover:bg-blue-700"
               >
-                <X className="w-6 h-6" />
+                {t('waitlist.gotIt')}
               </button>
             </div>
-
-            {/* Content */}
-            <div className="p-6">
-              <AnimatePresence mode="wait">
-                {showSuccess ? (
-                  <motion.div
-                    key="success"
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -10 }}
-                    className="text-center py-4"
-                  >
-                    {/* Success Icon */}
-                    <div className="flex justify-center mb-4">
-                      <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center">
-                        <CheckCircle className="w-10 h-10 text-green-500" />
-                      </div>
-                    </div>
-
-                    {/* Success Message */}
-                    <h4 className="text-2xl font-bold text-gray-900 mb-3">
-                      {t('waitlist.successTitle')}
-                    </h4>
-                    <p className="text-gray-600 mb-6">
-                      {t('waitlist.successMessage')}
-                    </p>
-
-                    {/* Got it Button */}
-                    <motion.button
-                      onClick={handleClose}
-                      whileHover={{ scale: 1.02 }}
-                      whileTap={{ scale: 0.98 }}
-                      className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-semibold transition-colors"
-                    >
-                      {t('waitlist.gotIt')}
-                    </motion.button>
-                  </motion.div>
-                ) : (
-                  <motion.div
-                    key="form"
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -10 }}
-                  >
-                    <WaitlistForm onSuccess={handleSuccess} />
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+          ) : (
+            <WaitlistForm onSuccess={() => setShowSuccess(true)} />
+          )}
+        </div>
+      </div>
+    </div>
   );
 };

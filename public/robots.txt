@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /de/pricing
+Disallow: /en/pricing
+
+Sitemap: https://www.getabrax.com/sitemap.xml

@@ -1,74 +1,42 @@
-import { useMemo } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { Container, Theme } from './settings/types';
-import { NavigationProvider } from './components/context/NavigationContext';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { WaitlistProvider } from './components/context/WaitlistContext';
 import { WaitlistModal } from './components/waitlist/WaitlistModal';
-import { LandingPage } from './components/generated/LandingPage';
-import { AboutPage } from './components/pages/AboutPage';
-import { CareersPage } from './components/pages/CareersPage';
-import { PressPage } from './components/pages/PressPage';
+import { LocaleLayout, RootRedirect } from './components/layout/LocaleLayout';
+import { ScrollManager } from './components/utils/ScrollManager';
+import { LandingPage } from './components/pages/LandingPage';
+import { PricingPage } from './components/pages/PricingPage';
 import { ContactPage } from './components/pages/ContactPage';
-import { DocumentationPage } from './components/pages/DocumentationPage';
-import { HelpCenterPage } from './components/pages/HelpCenterPage';
-import { PrivacyPolicyPage } from './components/pages/PrivacyPolicyPage';
-import { TermsOfServicePage } from './components/pages/TermsOfServicePage';
-import { CookiePolicyPage } from './components/pages/CookiePolicyPage';
-import { GdprPage } from './components/pages/GdprPage';
-import { DeleteAccountPage } from './components/pages/DeleteAccountPage';
-import { ScrollToTop } from './components/utils/ScrollToTop';
+import { AboutPage } from './components/pages/AboutPage';
+import { LegalPage } from './components/pages/LegalPage';
 
-let theme: Theme = 'light';
-// only use 'centered' container for standalone components, never for full page apps or websites.
-let container: Container = 'none';
-
+// URL scheme: every page sits under /de or /en. The bare root and old
+// unprefixed paths redirect to the visitor's preferred language (see
+// LocaleLayout). `:feature?` lets the home page carry a showcase view slug
+// such as /de/winterdienst; static segments like /contact rank higher, so
+// they never collide with it.
 function App() {
-  function setTheme(theme: Theme) {
-    if (theme === 'dark') {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
-  }
-
-  setTheme(theme);
-
-  const appContent = useMemo(() => {
-    return (
-      <WaitlistProvider>
-        <NavigationProvider>
-          <Router>
-            <ScrollToTop />
-            <Routes>
-              <Route path="/" element={<LandingPage />} />
-              <Route path="/about" element={<AboutPage />} />
-              <Route path="/careers" element={<CareersPage />} />
-              <Route path="/press" element={<PressPage />} />
-              <Route path="/contact" element={<ContactPage />} />
-              <Route path="/documentation" element={<DocumentationPage />} />
-              <Route path="/help-center" element={<HelpCenterPage />} />
-              <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
-              <Route path="/terms-of-service" element={<TermsOfServicePage />} />
-              <Route path="/cookie-policy" element={<CookiePolicyPage />} />
-              <Route path="/gdpr" element={<GdprPage />} />
-              <Route path="/delete-account" element={<DeleteAccountPage />} />
-            </Routes>
-          </Router>
-          <WaitlistModal />
-        </NavigationProvider>
-      </WaitlistProvider>
-    );
-  }, []);
-
-  if (container === 'centered') {
-    return (
-      <div className="h-full w-full flex flex-col items-center justify-center">
-        {appContent}
-      </div>
-    );
-  } else {
-    return appContent;
-  }
+  return (
+    <WaitlistProvider>
+      <BrowserRouter>
+        <ScrollManager />
+        <Routes>
+          <Route path="/" element={<RootRedirect />} />
+          <Route path="/:lang" element={<LocaleLayout />}>
+            <Route path=":feature?" element={<LandingPage />} />
+            <Route path="pricing" element={<PricingPage />} />
+            <Route path="contact" element={<ContactPage />} />
+            <Route path="about" element={<AboutPage />} />
+            <Route path="privacy-policy" element={<LegalPage pageKey="privacyPolicy" />} />
+            <Route path="terms-of-service" element={<LegalPage pageKey="termsOfService" />} />
+            <Route path="cookie-policy" element={<LegalPage pageKey="cookiePolicy" />} />
+            <Route path="gdpr" element={<LegalPage pageKey="gdpr" />} />
+            <Route path="delete-account" element={<LegalPage pageKey="deleteAccount" />} />
+          </Route>
+        </Routes>
+        <WaitlistModal />
+      </BrowserRouter>
+    </WaitlistProvider>
+  );
 }
 
 export default App;
