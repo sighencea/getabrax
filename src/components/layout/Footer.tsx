@@ -2,7 +2,7 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { useLocalePath } from '../../i18n/locale';
-import { APP_SIGN_IN_URL, CONTACT_EMAIL } from '../../config/site';
+import { CONTACT_EMAIL } from '../../config/site';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import logoImage from '../../assets/images/logo/Abrax_logo_horizontal_alternative_dark.png';
 
@@ -25,7 +25,6 @@ export const Footer: React.FC = () => {
         { label: t('footer.links.howItWorks'), to: localePath('/#so-funktionierts') },
         { label: t('footer.links.faq'), to: localePath('/#faq') },
         { label: t('footer.links.pricing'), to: localePath('/pricing') },
-        { label: t('footer.links.signIn'), href: APP_SIGN_IN_URL },
       ],
     },
     {

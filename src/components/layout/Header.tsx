@@ -4,7 +4,6 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { useWaitlist } from '../context/WaitlistContext';
 import { useLocalePath } from '../../i18n/locale';
-import { APP_SIGN_IN_URL } from '../../config/site';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import logoImage from '../../assets/images/logo/Abrax_logo_horizontal_alternative_dark.png';
@@ -63,12 +62,6 @@ export const Header: React.FC = () => {
 
         <div className="hidden lg:flex items-center gap-4">
           <LanguageSwitcher />
-          <a
-            href={APP_SIGN_IN_URL}
-            className="text-sm font-medium text-gray-700 hover:text-blue-700 transition-colors"
-          >
-            {t('cta.signIn')}
-          </a>
           <button
             type="button"
             onClick={openWaitlist}
@@ -109,12 +102,6 @@ export const Header: React.FC = () => {
                 {link.label}
               </Link>
             ))}
-            <a
-              href={APP_SIGN_IN_URL}
-              className="block px-4 py-3 text-lg font-medium rounded-lg text-gray-800 hover:text-blue-700 hover:bg-gray-50"
-            >
-              {t('cta.signIn')}
-            </a>
           </nav>
           <div className="p-4 border-t border-gray-200">
             <button

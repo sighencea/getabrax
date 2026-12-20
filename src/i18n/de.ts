@@ -19,7 +19,6 @@ export default {
     primaryShort: 'Auf die Warteliste',
     secondaryShowcase: 'Abrax in Aktion ansehen',
     demo: 'Demo anfragen',
-    signIn: 'Anmelden',
   },
   meta: {
     home: {
@@ -76,7 +75,7 @@ export default {
       'Abrax ist aus einem konkreten Fall entstanden: Ein Hausmeisterbetrieb arbeitete mit sieben verschiedenen Tools, für einmalige Aufträge, wiederkehrende Aufgaben, Checklisten, Zeiterfassung, Mülltonnen, Personalverwaltung und die Abstimmung im Winterdienst. Keines davon wusste vom anderen.',
       'Wer im Büro plant, braucht den Überblick. Wer vor Ort arbeitet, braucht den Auftrag auf dem Telefon und will die Arbeit mit zwei Fotos abschließen. Abrax verbindet beides in einem Werkzeug, das wir 2026 im laufenden Betrieb getestet haben.',
     ],
-    signature: 'Radu Sighencea, Gründer von Abrax',
+    signature: 'Radu Sighencea, Mitgründer von Abrax',
   },
   showcase: {
     eyebrow: 'Das Produkt',
@@ -562,6 +561,7 @@ export default {
     whyTitle: 'Warum es Abrax gibt',
     whoTitle: 'Für wen wir bauen',
     who: 'Für Betriebe mit etwa 5 bis 50 Mitarbeitern: Hausmeisterservice, Gebäudeservice, Winterdienst, Reinigung, Grünpflege und Hausverwaltungen mit eigenem Team. Für die Person, die 30 Aufträge auf mehrere Objekte verteilt, und für die Person, die mit dem Telefon im Keller steht.',
+    whoSignature: 'Nexhmedin Balija, Mitgründer von Abrax',
     statusTitle: 'Wo wir stehen',
     status:
       'Abrax wurde 2026 ausgiebig im laufenden Betrieb getestet. Jetzt führen wir es mit einer geschlossenen Gruppe von Betrieben ein, bevor es öffentlich verfügbar wird.',
@@ -577,7 +577,6 @@ export default {
       howItWorks: "So funktioniert's",
       faq: 'Häufige Fragen',
       pricing: 'Preise (Entwurf)',
-      signIn: 'Anmelden',
       about: 'Über Abrax',
       contact: 'Kontakt und Demo',
       privacyPolicy: 'Datenschutzerklärung',

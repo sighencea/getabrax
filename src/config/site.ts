@@ -4,9 +4,6 @@
 
 export const SITE_URL = 'https://www.getabrax.com';
 
-export const APP_URL = 'https://app.abrax.one';
-export const APP_SIGN_IN_URL = `${APP_URL}/auth/signin`;
-
 export const CONTACT_EMAIL = 'info@abrax.one';
 
 // PHP mail handler (server/formular/index.php) deployed on the hosting

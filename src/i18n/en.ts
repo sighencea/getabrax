@@ -19,7 +19,6 @@ export default {
     primaryShort: 'Join the waiting list',
     secondaryShowcase: 'See how Abrax works',
     demo: 'Request a demo',
-    signIn: 'Sign in',
   },
   meta: {
     home: {
@@ -74,7 +73,7 @@ export default {
       'Abrax started with one real case: a caretaking company running seven different tools, for one-off jobs, recurring tasks, checklists, time tracking, waste collection, staff administration and winter service coordination. None of them knew about the others.',
       'The person planning in the office needs the overview. The person on site needs the job on their phone and wants to close it with two photos. Abrax joins both in one tool, which we tested in day-to-day operations throughout 2026.',
     ],
-    signature: 'Radu Sighencea, founder of Abrax',
+    signature: 'Radu Sighencea, co-founder of Abrax',
   },
   showcase: {
     eyebrow: 'The product',
@@ -560,6 +559,7 @@ export default {
     whyTitle: 'Why Abrax exists',
     whoTitle: 'Who we build for',
     who: 'For companies with roughly 5 to 50 employees: caretaking, building services, winter service, cleaning, grounds maintenance and property managers with their own team. For the person distributing 30 jobs across several sites, and for the person standing in a basement with a phone.',
+    whoSignature: 'Nexhmedin Balija, co-founder of Abrax',
     statusTitle: 'Where we are',
     status:
       'Abrax was tested extensively in day-to-day operations during 2026. We are now rolling it out to a closed group of companies before it becomes publicly available.',
@@ -575,7 +575,6 @@ export default {
       howItWorks: 'How it works',
       faq: 'FAQ',
       pricing: 'Pricing (draft)',
-      signIn: 'Sign in',
       about: 'About Abrax',
       contact: 'Contact and demo',
       privacyPolicy: 'Privacy Policy',

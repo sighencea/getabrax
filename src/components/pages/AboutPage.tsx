@@ -24,7 +24,8 @@ export const AboutPage: React.FC = () => {
         <p className="text-sm font-medium text-gray-500 mb-10">{t('story.signature')}</p>
 
         <h2 className="text-2xl font-bold text-gray-900 mb-3">{t('about.whoTitle')}</h2>
-        <p className="text-gray-700 leading-relaxed mb-10">{t('about.who')}</p>
+        <p className="text-gray-700 leading-relaxed mb-4">{t('about.who')}</p>
+        <p className="text-sm font-medium text-gray-500 mb-10">{t('about.whoSignature')}</p>
 
         <h2 className="text-2xl font-bold text-gray-900 mb-3">{t('about.statusTitle')}</h2>
         <p className="text-gray-700 leading-relaxed">{t('about.status')}</p>

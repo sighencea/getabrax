@@ -44,7 +44,7 @@ slug is accepted under either prefix.
 
 ```
 src/
-  config/site.ts          destinations: app sign-in, contact e-mail, form endpoint
+  config/site.ts          destinations: contact e-mail, form endpoint, site URL
   content/showcase.ts     showcase views (ids, slugs, web/mobile surface)
   content/screenshots.ts  screenshot lookup by `<view>-<lang>` file name
   content/pricing.ts      draft plans, feature matrix, add-ons (structure + prices)
