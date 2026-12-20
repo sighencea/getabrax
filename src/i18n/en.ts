@@ -117,7 +117,7 @@ export default {
         question: 'When was the pavement last cleared?',
         explanation:
           'Every winter service visit is recorded with time, amount of de-icing material and photos before and after the work. That is your evidence when someone asks.',
-        caption: 'Web view: completed winter service visit with time and de-icing amount.',
+        caption: 'Web view: completed winter service visit with time, de-icing amount and photo.',
         alt: 'Abrax winter service visit with timestamp, de-icing material in kilograms and photos',
         points: [
           'Visits per property with date and time',

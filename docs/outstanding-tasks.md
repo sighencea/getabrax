@@ -4,12 +4,11 @@ Open items for the marketing site. Tick or delete a line when it is done.
 
 ## Launch blockers
 
-- [ ] **Contact / demo form backend.** Create the form subdomain (for example
-      `formular.abrax.one`), upload `server/formular/index.php`, set the sender
-      mailbox `noreply@abrax.one` as the subdomain's outgoing site e-mail, add the
-      hosting provider's SPF include to `abrax.one`, then set `VITE_FORM_ENDPOINT`
-      in Vercel and redeploy. Steps are in the README. Until then the contact page
-      shows the e-mail fallback instead of the form.
+- [ ] **Contact / demo form backend.** Subdomain `contactform.abrax.one` and the
+      PHP upload are done (2026-12-20); SPF already covers one.com. Left: re-upload
+      the handler with `SENDER = info@abrax.one`, set `VITE_FORM_ENDPOINT` in Vercel,
+      redeploy, then one live test submission. Until then the contact page shows
+      the e-mail fallback instead of the form.
 - [ ] **German legal pages still contain placeholders** (`[FIRMENNAME_PLATZHALTER]`,
       `[DATUM_PLATZHALTER]`, `[RECHTLICH_EMAIL_PLATZHALTER]`, `[FIRMENADRESSE_PLATZHALTER]`,
       `[GERICHTSBARKEIT_PLATZHALTER]`, `[DPO_KONTAKT_PLATZHALTER]`) in `src/i18n/legal/de.ts`.
@@ -23,10 +22,11 @@ Open items for the marketing site. Tick or delete a line when it is done.
       names in the README):
       - `keys-de`: German Schlüsseldetails of the Shed Key from the phone; until
         then the German page shows the English capture with a note.
-      - `mobile-de/en` and `walk-mobile-de/en`: phone app captures of the offline
-        job; the views render text only until the files exist. Ideally the
-        Lindenhof winter job completed from the phone with two photos, so the
-        walkthrough and the winter report show real photos.
+      - `mobile-de/en`: phone capture of a job while the phone is offline (the
+        banner "Du bist offline, N Änderungen werden später synchronisiert");
+        the view renders text only until the files exist.
+      - `walk-mobile-de`: German version of the phone completion form (English
+        one is in place and shown on the German page with a note).
 - [ ] **Deploy the app fix** in the abrax repo: web winter task detail page now has
       an admin Edit button and shows the completion type label instead of the raw
       value. Until it is deployed, winter task titles can only be changed in the

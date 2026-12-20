@@ -1,8 +1,8 @@
 <?php
 /* Contact and demo-request endpoint for getabrax.com.
    The website is a static Vite build (Vercel) and cannot send mail itself.
-   This script is deployed on the hosting webspace under its own subdomain
-   (e.g. https://formular.abrax.one/) and receives the form data that
+   This script is deployed on the one.com webspace under its own subdomain
+   (https://contactform.abrax.one/) and receives the form data that
    src/components/pages/ContactPage.tsx posts via fetch() as FormData.
    It always answers with JSON; the page only evaluates the HTTP status
    (2xx = confirmation, anything else = error with the e-mail fallback).
@@ -10,9 +10,10 @@
    parameter as null to the native function, which throws under strict types. */
 
 const RECIPIENT = 'info@abrax.one';
-// Sender must belong to the domain whose SPF record includes the hosting
-// provider, otherwise DMARC fails at the recipient.
-const SENDER = 'noreply@abrax.one';
+// Must equal the subdomain's "Outgoing Site Email" in the one.com panel: one.com
+// rewrites the envelope sender to that address, and abrax.one's SPF record
+// already includes _custspf.one.com, so mail from the webspace passes SPF.
+const SENDER = 'info@abrax.one';
 const SENDER_NAME = 'Abrax Website';
 const ALLOWED_ORIGINS = ['https://getabrax.com', 'https://www.getabrax.com'];
 

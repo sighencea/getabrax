@@ -119,7 +119,7 @@ export default {
         question: 'Wann wurde der Gehweg zuletzt geräumt?',
         explanation:
           'Jeder Winterdienst-Einsatz wird mit Uhrzeit, Streumittelmenge und Fotos vor und nach der Arbeit festgehalten. So haben Sie den Nachweis, wenn jemand nachfragt.',
-        caption: 'Webansicht: abgeschlossener Winterdienst-Einsatz mit Zeitpunkt und Streumittelmenge.',
+        caption: 'Webansicht: abgeschlossener Winterdienst-Einsatz mit Zeitpunkt, Streumittelmenge und Foto.',
         alt: 'Abrax Winterdienst-Einsatz mit Zeitstempel, Streumittel in Kilogramm und Fotos',
         points: [
           'Einsätze je Objekt mit Datum und Uhrzeit',
