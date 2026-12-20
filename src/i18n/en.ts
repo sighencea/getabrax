@@ -412,7 +412,7 @@ export default {
       'You pay for functionality, not headcount',
     ],
     perMonth: 'per month',
-    taxNote: 'All prices net, plus statutory VAT, per company.',
+    taxNote: 'All prices net, plus statutory VAT, per company. VAT is added at checkout.',
     billingNote: 'Cancel monthly. Annual billing and discounts are still open.',
     plans: {
       clarity: {
@@ -548,7 +548,6 @@ export default {
         'Trial after public launch: length and scope (discussed: 10 days with full Control scope)',
         'Annual billing and founding partner discount',
         'Fair-use rule for storage with very many photos and documents',
-        'Net or gross prices on the public page',
       ],
     },
     cta: 'Prices are not published yet. We answer questions via the contact form.',

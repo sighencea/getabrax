@@ -414,7 +414,7 @@ export default {
       'Sie zahlen für Funktionen, nicht für Köpfe',
     ],
     perMonth: 'pro Monat',
-    taxNote: 'Alle Preise netto zzgl. gesetzlicher Umsatzsteuer, pro Betrieb.',
+    taxNote: 'Alle Preise netto zzgl. gesetzlicher Umsatzsteuer, pro Betrieb. Die Umsatzsteuer wird beim Abschluss ausgewiesen.',
     billingNote: 'Monatlich kündbar. Jahreszahlung und Rabatte sind noch offen.',
     plans: {
       clarity: {
@@ -550,7 +550,6 @@ export default {
         'Testphase nach dem öffentlichen Start: Dauer und Umfang (im Gespräch: 10 Tage mit vollem Control-Umfang)',
         'Jahreszahlung und Rabatt für Gründungspartner',
         'Fair-Use-Regel für Speicherplatz bei sehr vielen Fotos und Dokumenten',
-        'Netto- oder Bruttopreise auf der öffentlichen Seite',
       ],
     },
     cta: 'Preise sind noch nicht veröffentlicht. Fragen beantworten wir über das Kontaktformular.',

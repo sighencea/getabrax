@@ -4,11 +4,9 @@ Open items for the marketing site. Tick or delete a line when it is done.
 
 ## Launch blockers
 
-- [ ] **Contact / demo form backend.** Subdomain `contactform.abrax.one` and the
-      PHP upload are done (2026-12-20); SPF already covers one.com. Left: re-upload
-      the handler with `SENDER = info@abrax.one`, set `VITE_FORM_ENDPOINT` in Vercel,
-      redeploy, then one live test submission. Until then the contact page shows
-      the e-mail fallback instead of the form.
+- [x] **Contact / demo form backend.** Done 2026-12-20: `contactform.abrax.one`
+      on one.com (PHP 8.4, outgoing mail info@abrax.one), `VITE_FORM_ENDPOINT` set in
+      the getabrax Vercel project, live test submission with umlauts arrived intact.
 - [ ] **German legal pages still contain placeholders** (`[FIRMENNAME_PLATZHALTER]`,
       `[DATUM_PLATZHALTER]`, `[RECHTLICH_EMAIL_PLATZHALTER]`, `[FIRMENADRESSE_PLATZHALTER]`,
       `[GERICHTSBARKEIT_PLATZHALTER]`, `[DPO_KONTAKT_PLATZHALTER]`) in `src/i18n/legal/de.ts`.
@@ -18,15 +16,7 @@ Open items for the marketing site. Tick or delete a line when it is done.
 
 ## Content and assets
 
-- [ ] **Product screenshots** still missing (drop into `src/assets/screenshots/`,
-      names in the README):
-      - `keys-de`: German Schlüsseldetails of the Shed Key from the phone; until
-        then the German page shows the English capture with a note.
-      - `mobile-de/en`: phone capture of a job while the phone is offline (the
-        banner "Du bist offline, N Änderungen werden später synchronisiert");
-        the view renders text only until the files exist.
-      - `walk-mobile-de`: German version of the phone completion form (English
-        one is in place and shown on the German page with a note).
+- [x] **Product screenshots**: complete in both languages (26 files, 2026-12-20).
 - [ ] **Deploy the app fix** in the abrax repo: web winter task detail page now has
       an admin Edit button and shows the completion type label instead of the raw
       value. Until it is deployed, winter task titles can only be changed in the
@@ -37,8 +27,9 @@ Open items for the marketing site. Tick or delete a line when it is done.
       them replaced in the page. Old completed regular tasks ("Fiadh test 3",
       "TEST custom recurrence 14 days") still appear in the Evergreen Wohnbau
       property report.
-- [ ] Decide net vs gross prices and the feature allocation on the internal
-      `/pricing` draft before linking it publicly.
+- [ ] Feature allocation on the internal `/pricing` draft: to be agreed with the
+      co-founder before the page goes public. Price display is decided: net,
+      VAT added at checkout (2026-12-20).
 
 ## Housekeeping
 
