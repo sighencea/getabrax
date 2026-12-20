@@ -21,21 +21,22 @@ Open items for the marketing site. Tick or delete a line when it is done.
 
 - [ ] **Product screenshots** still missing (drop into `src/assets/screenshots/`,
       names in the README):
-      - `winter-de/en`: a completed winter visit. In the test company, create the
-        winter job "Gehweg räumen und streuen" at Wohnanlage Lindenhof, assign it
-        to Thomas Berger and complete it from the phone with the grit amount and
-        two photos. Creating and completing tasks was blocked for the assistant.
-      - `walk-plan-de/en` and `walk-report-de/en`: the same Lindenhof job before
-        and after completion (web views).
-      - `report-de/en`: first page of a generated property or winter report PDF
-        with the sample data ("Download PDF" in the property export dialog).
       - `keys-de`: German Schlüsseldetails of the Shed Key from the phone; until
         then the German page shows the English capture with a note.
-      - `mobile-de/en` and `walk-mobile-de/en`: skipped for now, the views render
-        text only until the files exist.
-      - `dashboard-*`: retake after the three winter test tasks ("Bine",
-        "Mastermind", "Salt only") are renamed or completed; they cannot be
-        edited from the web app.
+      - `mobile-de/en` and `walk-mobile-de/en`: phone app captures of the offline
+        job; the views render text only until the files exist. Ideally the
+        Lindenhof winter job completed from the phone with two photos, so the
+        walkthrough and the winter report show real photos.
+- [ ] **Deploy the app fix** in the abrax repo: web winter task detail page now has
+      an admin Edit button and shows the completion type label instead of the raw
+      value. Until it is deployed, winter task titles can only be changed in the
+      mobile app.
+- [ ] Optional data tidy-up in the test company: the completed winter visits of
+      the old test tasks keep their old titles ("Bine", "Mastermind", "Salt only")
+      in the activity feed and in property reports; the dashboard captures have
+      them replaced in the page. Old completed regular tasks ("Fiadh test 3",
+      "TEST custom recurrence 14 days") still appear in the Evergreen Wohnbau
+      property report.
 - [ ] Decide net vs gross prices and the feature allocation on the internal
       `/pricing` draft before linking it publicly.
 

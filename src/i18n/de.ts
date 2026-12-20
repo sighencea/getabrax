@@ -119,7 +119,7 @@ export default {
         question: 'Wann wurde der Gehweg zuletzt geräumt?',
         explanation:
           'Jeder Winterdienst-Einsatz wird mit Uhrzeit, Streumittelmenge und Fotos vor und nach der Arbeit festgehalten. So haben Sie den Nachweis, wenn jemand nachfragt.',
-        caption: 'Webansicht: abgeschlossener Winterdienst-Einsatz mit Zeitpunkt und Fotos.',
+        caption: 'Webansicht: abgeschlossener Winterdienst-Einsatz mit Zeitpunkt und Streumittelmenge.',
         alt: 'Abrax Winterdienst-Einsatz mit Zeitstempel, Streumittel in Kilogramm und Fotos',
         points: [
           'Einsätze je Objekt mit Datum und Uhrzeit',
@@ -158,7 +158,7 @@ export default {
         question: 'Was kann ich dem Auftraggeber schicken?',
         explanation:
           'Aus den dokumentierten Einsätzen erstellt Abrax einen Bericht als PDF: Objektbericht, Winterbericht oder Leistungsnachweis mit Fotos. Fotos im PDF sind über einen Zugangscode geschützt.',
-        caption: 'Beispiel eines erzeugten Berichts mit Beispieldaten.',
+        caption: 'Von Abrax erzeugter Winterbericht als PDF, mit Beispieldaten.',
         alt: 'Von Abrax erzeugter PDF-Bericht mit erledigten Aufträgen und Fotos',
         points: [
           'Objektbericht, Winterbericht und Leistungsnachweis als PDF',
