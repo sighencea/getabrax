@@ -413,7 +413,7 @@ export default {
     ],
     perMonth: 'per month',
     taxNote: 'All prices net, plus statutory VAT, per company. VAT is added at checkout.',
-    billingNote: 'Cancel monthly. Annual billing and discounts are still open.',
+    billingNote: 'Every plan comes with a 30-day free trial. Cancel monthly. Annual billing and discounts are still open.',
     plans: {
       clarity: {
         name: 'Abrax Clarity',
@@ -545,7 +545,6 @@ export default {
       headline: 'Still to decide',
       items: [
         'Allocation of features to the three plans (this draft follows the split from 31 March 2026, extended by the features added since)',
-        'Trial after public launch: length and scope (discussed: 10 days with full Control scope)',
         'Annual billing and founding partner discount',
         'Fair-use rule for storage with very many photos and documents',
       ],

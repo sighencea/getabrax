@@ -415,7 +415,7 @@ export default {
     ],
     perMonth: 'pro Monat',
     taxNote: 'Alle Preise netto zzgl. gesetzlicher Umsatzsteuer, pro Betrieb. Die Umsatzsteuer wird beim Abschluss ausgewiesen.',
-    billingNote: 'Monatlich kündbar. Jahreszahlung und Rabatte sind noch offen.',
+    billingNote: 'Jedes Abo 30 Tage kostenlos testen. Monatlich kündbar. Jahreszahlung und Rabatte sind noch offen.',
     plans: {
       clarity: {
         name: 'Abrax Clarity',
@@ -547,7 +547,6 @@ export default {
       headline: 'Noch zu entscheiden',
       items: [
         'Zuordnung der Funktionen zu den drei Abos (dieser Entwurf folgt der Aufteilung vom 31. März 2026, ergänzt um die seitdem hinzugekommenen Funktionen)',
-        'Testphase nach dem öffentlichen Start: Dauer und Umfang (im Gespräch: 10 Tage mit vollem Control-Umfang)',
         'Jahreszahlung und Rabatt für Gründungspartner',
         'Fair-Use-Regel für Speicherplatz bei sehr vielen Fotos und Dokumenten',
       ],
