@@ -51,6 +51,12 @@ Fonts are self-hosted (`@fontsource/red-hat-*`), never loaded from Google Fonts 
   the `icon-*` and favicon files are the charcoal tile icons. Mobile `assets/` (icon, adaptive icon on
   charcoal, splash on ivory, white notification silhouette) need a store build to ship.
 
+- Android adaptive icon: the launcher shows only the inner two thirds of the 1024 foreground, so
+  `apps/mobile/assets/adaptive-icon.png` is rendered from `apps/web/public/brand/icon-android-adaptive.svg`
+  (the graphite gradient full-bleed, the symbol at 470px) with the config background `#202124`. The
+  logo system's "maskable" file is sized for the web PWA safe zone (80%) and clips on Android; do not
+  reuse it there. Render with any SVG rasteriser at 1024 (sharp was used, no repo dependency).
+
 ## Exports
 `tokens.css` in `apps/web/src/styles/hallmark/`. Tailwind v3 utilities for the roles are in `apps/web/tailwind.config.js`
 (`paper`, `ink`, `muted`, `rule`, `accent`, `signal-green`, `font-display`, `font-figure`, `rounded-card`, `rounded-key`, `shadow-card`).
